@@ -1,1 +1,1 @@
-// todo: 实现计算函数
+function product(a, b) { return a * b; }
