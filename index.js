@@ -1,1 +1,1 @@
-// todo: 实现计算函数
+function add(a, b) { return a + b; }
